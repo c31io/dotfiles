@@ -11,6 +11,7 @@
     enableFishIntegration = true;
     package = pkgs.ghostty-bin;
     settings = {
+      font-family = "JetBrainsMono Nerd Font";
       theme = "Ayu Light";
     };
   };
